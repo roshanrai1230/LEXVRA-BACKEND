@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1784099947580",
+    "title": "Video Editor",
+    "department": "IT",
+    "location": "Mohali",
+    "type": "Internship"
+  },
+  {
+    "id": "1784023121890",
+    "title": "AIML",
+    "department": "IT",
+    "location": "MOHALI",
+    "type": "Part-Time"
+  },
+  {
+    "id": "1",
+    "title": "Senior Frontend Engineer",
+    "department": "Engineering",
+    "location": "Remote",
+    "type": "Full-Time"
+  },
+  {
+    "id": "2",
+    "title": "UI/UX Product Designer",
+    "department": "Design",
+    "location": "New York / Hybrid",
+    "type": "Full-Time"
+  },
+  {
+    "id": "3",
+    "title": "Backend Developer (Node.js)",
+    "department": "Engineering",
+    "location": "Remote",
+    "type": "Full-Time"
+  },
+  {
+    "id": "4",
+    "title": "Digital Marketing Specialist",
+    "department": "Marketing",
+    "location": "London / Hybrid",
+    "type": "Contract"
+  }
+]
